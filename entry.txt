@@ -1,0 +1,7 @@
+FORMULA: Milo the Orange Cat and the Rain Lantern
+CHARACTER LOCK: Milo=small orange tabby, big green eyes, blue scarf (front/side/back+expr sheet, seed 42, ref milo.png per prompt); Friend=fluffy white rabbit, pink nose, yellow raincoat (sheet, seed 73, ref rabbit.png per prompt)
+PROMPT TEMPLATE: "[STYLE] Pixar 3D, soft warm light, 9:16, 24fps | [CHAR] {role}, seed {id} | [SCENE] {desc} | [MOTION] slow smooth no morph | [SOUND] {track id}"
+TOOLCHAIN: Midjourney v6 (stills) > Runway Gen4 (motion, seed inherit, cam lock) > ElevenLabs (Milo ID:X123, Rabbit ID:Y456) > Epidemic Sound (BGM ID:Z789, SFX ID:W012) > CapCut (assemble, LUT "warm rain", -14 LUFS)
+WORKFLOW: 1) role sheet/ref 2) per-scene stills 3) animate 4) audio mix 5) consistency check
+SCENES: S1 rain walk lantern unlit (BGM intro + rain SFX); S2 lantern gold rain to sparkles (BGM rise + chime); S3 friends under umbrella shared glow (BGM chorus + meow+chuckle)
+CHECK: Cross-scene audit: seed/voice/BGM IDs inherited
